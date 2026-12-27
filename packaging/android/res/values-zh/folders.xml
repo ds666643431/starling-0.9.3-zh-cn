@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_folder_failed">没有可用的文件管理器可以打开该文件夹。请打开「文件」App，在菜单里选择 Starling。</string>
+</resources>

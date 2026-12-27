@@ -1,0 +1,12 @@
+{
+  "sunrise.extras.mod_audio_streams": "模组音频流",
+  "sunrise.extras.mod_audio_streams.tooltip": "模组可以播放它们生成的声音（语音聊天、电台、音乐播放器）。关闭后都按“听不到”处理。",
+  "sunrise.get_the_game.about": "这是 Sunrise 启动器安装并启动的游戏本体。它自身不包含 Minecraft 的文件，因此无法直接启动。",
+  "sunrise.get_the_game.button": "下载启动器",
+  "sunrise.get_the_game.download": "到 %s 下载启动器，然后在那里点「游玩」。",
+  "sunrise.get_the_game.minecraft": "Sunrise 需要你自己的 Minecraft: Java Edition。启动器会帮你登录，并从中准备游戏文件。",
+  "sunrise.get_the_game.title": "从启动器启动 Sunrise",
+  "sunrise.mods.screen.sunrise.authors": "Sunrise 贡献者",
+  "sunrise.mods.screen.sunrise.description": "Sunrise 是 Minecraft: Java Edition 的 Rust 重实现。sunrise-mods 文件夹里的模组可扩展它。",
+  "sunrise.server.clients_only": "此服务器只面向 Sunrise 客户端：%s"
+}
